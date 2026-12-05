@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Fatma Arafat Abu Elhamd
+ 👋 I'm Fatma Arafat Abu Elhamd
 
 🎓 I'm a Programming Student at WE School.
 
